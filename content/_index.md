@@ -17,6 +17,7 @@ sections:
       title: Recent News
       subtitle: ''
       text: |-
+        <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies">Transportation Research Part C</a>. <br>
         <span style="font-weight: bold;">2026.09</span>: Our paper "<span style="color: blue;">Beyond Left-to-Right: A Survey of Decoding Schedulers in Diffusion Language Model</span>" has been submitted for possible publication.<br>
         <span style="font-weight: bold;">2026.09</span>: I began my internship at Keeta, Meituan (Beidou Talent Program).<br>
         <span style="font-weight: bold;">2026.09</span>: Our papers "<span style="color: blue;">One Step is Enough: Multi-Agent Reinforcement Learning Based on One-Step Policy Optimization for Order Dispatch on Ride-Sharing Platforms</span>" and "<span style="color: blue;">Stage Light is Sequence²: Multi-Light Control via Imitation Learning</span>" have been accepted by <a href="https://neurips.cc/">NeurIPS 2026</a>. <br>
