@@ -17,6 +17,7 @@ sections:
       title: Recent News
       subtitle: ''
       text: |-
+        <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System</span>" has been accepted by <a href="https://kdd2027.kdd.org/">KDD 2027</a>. <br>
         <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies">Transportation Research Part C</a>. <br>
         <span style="font-weight: bold;">2026.09</span>: Our paper "<span style="color: blue;">Beyond Left-to-Right: A Survey of Decoding Schedulers in Diffusion Language Model</span>" has been submitted for possible publication.<br>
         <span style="font-weight: bold;">2026.09</span>: I began my internship at Keeta, Meituan (Beidou Talent Program).<br>

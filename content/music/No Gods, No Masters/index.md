@@ -1,5 +1,5 @@
 ---
-title: No Gods, No Masters (Arch Enemy Cover)
+title: No Gods, No Masters (Cover)
 summary: 
 tags:
   - Rights of Lethe
