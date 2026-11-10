@@ -14,7 +14,7 @@ author_notes:
 
 
 date: '2026-11-04T00:00:00Z'
-doi: ''
+doi: '10.1016/j.trc.2026.10613'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2026-11-04T00:00:00Z'
@@ -44,7 +44,7 @@ featured: false
 # - name: 
 #   url: 
 
-url_pdf: ''
+url_pdf: 'https://www.sciencedirect.com/science/article/pii/S0968090X26006157?dgcid=coauthor'
 url_code: 'https://github.com/RS2002/Scale-OSPO'
 url_dataset: ''
 url_poster: ''
