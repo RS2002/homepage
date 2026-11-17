@@ -17,6 +17,7 @@ sections:
       title: Recent News
       subtitle: ''
       text: |-
+        <span style="font-weight: bold;">2026.11</span>: An invitation talk "<span style="color: blue;">As Soon As Possible? Learning When to Hold in On-Demand Food Delivery with an LLM-Guided Evolutionary Algorithm</span>" will be delivered at <a href="https://www.cb.cityu.edu.hk/dao/ascihk2027/about.html">ASCI 2027</a>. <br>
         <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System</span>" has been accepted by <a href="https://kdd2027.kdd.org/">KDD 2027</a>. <br>
         <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies">Transportation Research Part C</a>. <br>
         <span style="font-weight: bold;">2026.09</span>: Our paper "<span style="color: blue;">Beyond Left-to-Right: A Survey of Decoding Schedulers in Diffusion Language Model</span>" has been submitted for possible publication.<br>
@@ -113,7 +114,7 @@ sections:
         #  icon: newspaper
         #  icon_pack: fas
         - name: Research Service 
-          description: "<span style='display: block; text-align: left;'>**Society Membership:** IEEE Student Member, ACM Student Member, AAAI Student Membership,CCF Student Member</span><span style='display: block; text-align: left;'>**Workshop Chair:** ICISCC Workshop 2026</span><span style='display: block; text-align: left;'>**TPC Membership:** IEEE WCNC Workshop 2024-2026, IEEE PIMRC Workshop 2024-2025, IEEE GLOBECOM Workshop 2025, IEEE/CIC ICCC Workshop 2025</span><span style='display: block; text-align: left;'>**Technical Reviewer:** IEEE TPAMI, IEEE TMC, IEEE/ACM TON, IEEE TCOM, IEEE IOT-J, IEEE OJ-COMS, IEEE WCL, IEEE CL, Transportation Research Part E, ACM TOMM, Frontiers in AI, MTAP, Bentham Science Book, IEEE ICASSP 2024-2027, ICLR 2025-2027, IEEE IJCNN 2025-2027, AAAI 2026-2027, ACM KDD 2027, ACM WWW 2027, IEEE ICME 2024-2026, IEEE WCNC 2024-2026, ACL ARR 2025-2026, IEEE MLSP 2025-2026, NeurIPS 2026, ICML 2026, CVPR 2026, ACM ICMR 2026, IEEE PIMRC 2024-2025, HKSTS 2024-2025, IEEE GLOBECOM 2025, IEEE/CIC ICCC 2025, IEEE AVSS 2025, IET IRC 2025, BTR 2025, IEEE SMC 2023</span>"
+          description: "<span style='display: block; text-align: left;'>**Society Membership:** IEEE Student Member, ACM Student Member, AAAI Student Membership,CCF Student Member</span><span style='display: block; text-align: left;'>**Workshop Chair:** ICISCC Workshop 2026</span><span style='display: block; text-align: left;'>**TPC Membership:** IEEE WCNC Workshop 2024-2026, IEEE PIMRC Workshop 2024-2025, IEEE GLOBECOM Workshop 2025, IEEE/CIC ICCC Workshop 2025</span><span style='display: block; text-align: left;'>**Technical Reviewer:** IEEE TPAMI, IEEE TMC, IEEE/ACM TON, IEEE TCOM, IEEE IOT-J, IEEE OJ-COMS, IEEE WCL, IEEE CL, Transportation Research Part E, ACM TOMM, TJSC, Frontiers in AI, MTAP, Bentham Science Book, IEEE ICASSP 2024-2027, ICLR 2025-2027, IEEE IJCNN 2025-2027, AAAI 2026-2027, ACM KDD 2027, ACM WWW 2027, IEEE ICME 2024-2026, IEEE WCNC 2024-2026, ACL ARR 2025-2026, IEEE MLSP 2025-2026, NeurIPS 2026, ICML 2026, CVPR 2026, ACM ICMR 2026, IEEE PIMRC 2024-2025, HKSTS 2024-2025, IEEE GLOBECOM 2025, IEEE/CIC ICCC 2025, IEEE AVSS 2025, IET IRC 2025, BTR 2025, IEEE SMC 2023</span>"
           icon: book
           icon_pack: fas
 
@@ -130,14 +131,6 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-      # - title: Visiting Student
-      #    company: University of California, Berkeley
-      #    company_url: 'https://www.berkeley.edu/'
-      #    company_logo: UCB
-      #    location: Berkeley, Full-time
-      #    date_start: '2027-01-01'
-      #    date_end: '2027-06-30'
-      #    description: '<a href="https://ce.berkeley.edu/">Department of Civil and Environmental Engineering</a> (Host: <a href="https://sites.google.com/view/manxi-wu/home">Prof. Manxi Wu</a>)'
         - title: Research Intern
           company: Meituan
           company_url: 'https://www.meituan.com/en-US/about-us'
