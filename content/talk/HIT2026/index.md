@@ -1,10 +1,10 @@
 ---
-title: (Northeastern University Seminar 2026) MARL Is Not the Only Answer -- Exploring Different Paradigms for Large-Scale Ride-Sharing Order Dispatch
+title: (HIT Seminar 2026) MARL Is Not the Only Answer -- Exploring Different Paradigms for Large-Scale Ride-Sharing Order Dispatch
 
 event: presentation
 event_url: 
 
-location: Shengyang, Liaoning
+location: Shenzhen, Guangdong
 address:
   street: 
   city: 
@@ -13,7 +13,7 @@ address:
   country: 
 
 summary: 
-abstract: '(i) 2026 Shenzhou Forum for International Young Scholars of Harbin Institute of Technology (HIT), 2026, Shenzhen, China  (ii) 2026 The Interdisciplinary Forum for Young Scholars Innovative Development in Northeastern University (NEU), 2026, Liaoning, China (iii) Young Scholars Forum of Central South University (CSU), 2026, Changsha, China (iv) Young Scholars Forum of Yangtze University, 2026, Nanchang, China'
+abstract: '(i) 2026 Shenzhou Forum for International Young Scholars of Harbin Institute of Technology (HIT), 2026, Shenzhen, China; (ii) 2026 The Interdisciplinary Forum for Young Scholars Innovative Development in Northeastern University (NEU), 2026, Liaoning, China; (iii) Young Scholars Forum of Central South University (CSU), 2026, Changsha, China; (iv) Young Scholars Forum of Yangtze University, 2026, Nanchang, China; (v) Forum on Frontier and Interdisciplinary Innovation of Artificial Intelligence at Beijing Normal University (BNU), 2026, Beijing, China'
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.

@@ -17,6 +17,7 @@ sections:
       title: Recent News
       subtitle: ''
       text: |-
+        <span style="font-weight: bold;">2026.12</span>: I began my internship at Yuanxi Technology.<br>
         <span style="font-weight: bold;">2026.11</span>: An invitation talk "<span style="color: blue;">As Soon As Possible? Learning When to Hold in On-Demand Food Delivery with an LLM-Guided Evolutionary Algorithm</span>" will be delivered at <a href="https://www.cb.cityu.edu.hk/dao/ascihk2027/about.html">ASCI 2027</a>. <br>
         <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System</span>" has been accepted by <a href="https://kdd2027.kdd.org/">KDD 2027</a>. <br>
         <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies">Transportation Research Part C</a>. <br>
@@ -43,12 +44,12 @@ sections:
         <span style="font-weight: bold;">2026.01</span>: Our paper "<span style="color: blue;">Real-Time Order Assignment for Ride-Sharing Platforms with a Mixture of Pre-booked and On-Demand Requests</span>" has been submitted for possible publication.<br>
         <span style="font-weight: bold;">2026.01</span>: Our papers "<span style="color: blue;">Triple-BERT: Do We Really Need MARL for Ride-Sharing Order Dispatch?</span>" and "<span style="color: blue;">Automatic Stage Lighting Control: Is it a  Rule-Driven Process or a Generative Task?</span>" have been accepted by <a href="https://iclr.cc/">ICLR 2026</a>. <br>
         <span style="font-weight: bold;">2026.01</span>: Our papers "<span style="color: blue;">Beyond Multi‑Agent Reinforcement Learning: Scalable Centralized Control for Large-Scale Dynamic Trip-Vehicle Assignment</span>" and "<span style="color: blue;">AutoFed: Personalized Federated Traffic Prediction via Adaptive Prompt</span>" have been submitted for possible publication.<br>
-        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles</span>" has been submitted for possible publication.<br>
-        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">Discriminatory Order Assignment and Payment-Setting on Food-Delivery Platforms: A Multi-Action and Multi-Agent Reinforcement Learning Framework</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-e-logistics-and-transportation-review">Transportation Research Part E</a>. <br>
-        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">Ride-Hailing Order Dispatching with A Mixture of On-Demand and Pre-Booked Requests via Reinforcement Learning</span>" has been accepted by <a href="https://cictp2026.sdjtu.edu.cn/index.htm">CICTP 2026</a>. <br>
-        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">KNN-MMD: Cross Domain Wireless Sensing via Local Distribution Alignment</span>" has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755">IEEE TMC</a>. <br>
-        <span style="font-weight: bold;">2025.12</span>: I have passed my Ph.D. Qualifying Examination with the proposal titled "<span style="color: blue;">Algorithmic Discrimination in On-Demand Food-Delivery Platforms using Multi-Agent Reinforcement Learning</span>".<br>
-        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">CSI-BERT2: A BERT-inspired Framework for Efficient CSI Prediction and Classification in Wireless Communication and Sensing</span>" has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755">IEEE TMC</a>. <br>
+#        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles</span>" has been submitted for possible publication.<br>
+#        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">Discriminatory Order Assignment and Payment-Setting on Food-Delivery Platforms: A Multi-Action and Multi-Agent Reinforcement Learning Framework</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-e-logistics-and-transportation-review">Transportation Research Part E</a>. <br>
+#        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">Ride-Hailing Order Dispatching with A Mixture of On-Demand and Pre-Booked Requests via Reinforcement Learning</span>" has been accepted by <a href="https://cictp2026.sdjtu.edu.cn/index.htm">CICTP 2026</a>. <br>
+#        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">KNN-MMD: Cross Domain Wireless Sensing via Local Distribution Alignment</span>" has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755">IEEE TMC</a>. <br>
+#        <span style="font-weight: bold;">2025.12</span>: I have passed my Ph.D. Qualifying Examination with the proposal titled "<span style="color: blue;">Algorithmic Discrimination in On-Demand Food-Delivery Platforms using Multi-Agent Reinforcement Learning</span>".<br>
+#        <span style="font-weight: bold;">2025.12</span>: Our paper "<span style="color: blue;">CSI-BERT2: A BERT-inspired Framework for Efficient CSI Prediction and Classification in Wireless Communication and Sensing</span>" has been accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755">IEEE TMC</a>. <br>
 #        <span style="font-weight: bold;">2025.11</span>: Our proposal "<span style="color: blue;">Towards Fairness in Transportation Gig Markets: Identifying, Imitating, and Mitigating Algorithm Discrimination via Deep Reinforcement Learning</span>" has been accepted by <a href="https://aaai.org/conference/aaai/aaai-26/doctoral-consortium-call/">AAAI/SIGAI Doctoral Consortium 2026</a>. <br>
 #        <span style="font-weight: bold;">2025.10</span>: Our paper "<span style="color: blue;">Pushing the Boundaries of Natural Reasoning: Interleaved Bonus from Formal-Logic Verification</span>" has been submitted for possible publication.<br>
 #        <span style="font-weight: bold;">2025.09</span>: Our paper "<span style="color: blue;">The Impacts of Data Privacy Regulations on Food-Delivery Platforms</span>" has been accepted by <a href="https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies">Transportation Research Part C</a>. <br>
@@ -132,26 +133,34 @@ sections:
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
         - title: Research Intern
+          company: Yuanxi Technology
+          company_url: 'https://yuanxiaitech.com/index.html'
+          company_logo: yuanxi
+          location: Hangzhou
+          date_start: '2026-12-01'
+          date_end: ''
+          description: 'Beidou Talent Program, <a href="https://www.keeta-global.com/">Keeta</a> (Mentor: <a href="https://github.com/yanghl96">Haolin Yang</a>, <a href="https://scholar.google.com/citations?user=dAPPORAAAAAJ">Huanyu Zheng</a>)'
+        - title: Research Intern
           company: Meituan
           company_url: 'https://www.meituan.com/en-US/about-us'
           company_logo: keeta
-          location: Shenzhen, Full-time
+          location: Shenzhen, Remote
           date_start: '2026-09-01'
-          date_end: '2026-12-30'
+          date_end: ''
           description: 'Beidou Talent Program, <a href="https://www.keeta-global.com/">Keeta</a> (Mentor: <a href="https://github.com/yanghl96">Haolin Yang</a>, <a href="https://scholar.google.com/citations?user=dAPPORAAAAAJ">Huanyu Zheng</a>)'
         - title: Research Intern
           company: Huawei
           company_url: 'https://www.huawei.com/eu/'
           company_logo: huawei
-          location: Shenzhen, Full-time
+          location: Shenzhen
           date_start: '2026-04-01'
           date_end: '2026-08-31'
           description: '<a href="https://www.noahlab.com.hk">Noah Ark Lab</a> (Mentor: <a href="https://openreview.net/profile?id=~Xialiang_Tong1">Xialiang Tong</a>), Central Research Institute, 2012 Laboratories'
         - title: Research Student
-          company: Likelihood Lab, Guangzhou WenSight Intelligent Technology Co., Ltd.
+          company: Likelihood Lab, Guangzhou WenSight Intelligent Technology
           company_url: 'http://www.maxlikelihood.cn/'
           company_logo: Likelihood
-          location: Online, Part-time
+          location: Remote
           date_start: '2024-02-01'
           date_end: '2024-07-31'
           description: 'The first Elite Scholarship'
@@ -159,7 +168,7 @@ sections:
           company: Shenzhen Research Institute of Big Data (SRIBD)
           company_url: 'http://www.sribd.cn/'
           company_logo: SRIBD
-          location: Shenzhen, Full-time
+          location: Shenzhen
           date_start: '2023-08-01'
           date_end: '2024-07-31'
           description: 'AI-RAN Lab (Host: <a href="https://sites.google.com/view/guangxuzhu/home">Prof. Guangxu Zhu</a>), Data-driven Intelligent Information System Laboratory and Center for Network System Optimization; Associated with the <a href="https://www.cuhk.edu.cn/zh-hans">Chinese University of Hong Kong, Shenzhen (CUHKSZ)</a>'
