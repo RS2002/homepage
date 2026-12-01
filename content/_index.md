@@ -139,7 +139,7 @@ sections:
           location: Hangzhou
           date_start: '2026-12-01'
           date_end: ''
-          description: 'Beidou Talent Program, <a href="https://www.keeta-global.com/">Keeta</a> (Mentor: <a href="https://github.com/yanghl96">Haolin Yang</a>, <a href="https://scholar.google.com/citations?user=dAPPORAAAAAJ">Huanyu Zheng</a>)'
+          description: 'Direction: Grid Optimization'
         - title: Research Intern
           company: Meituan
           company_url: 'https://www.meituan.com/en-US/about-us'
@@ -147,7 +147,7 @@ sections:
           location: Shenzhen, Remote
           date_start: '2026-09-01'
           date_end: ''
-          description: 'Beidou Talent Program, <a href="https://www.keeta-global.com/">Keeta</a> (Mentor: <a href="https://github.com/yanghl96">Haolin Yang</a>, <a href="https://scholar.google.com/citations?user=dAPPORAAAAAJ">Huanyu Zheng</a>)'
+          description: 'Beidou Talent Program, <a href="https://www.keeta-global.com/">Keeta</a> (Mentor: <a href="https://github.com/yanghl96">Haolin Yang</a>, <a href="https://scholar.google.com/citations?user=dAPPORAAAAAJ">Huanyu Zheng</a>); Direction: Food Delivery Dispatch'
         - title: Research Intern
           company: Huawei
           company_url: 'https://www.huawei.com/eu/'
@@ -155,7 +155,7 @@ sections:
           location: Shenzhen
           date_start: '2026-04-01'
           date_end: '2026-08-31'
-          description: '<a href="https://www.noahlab.com.hk">Noah Ark Lab</a> (Mentor: <a href="https://openreview.net/profile?id=~Xialiang_Tong1">Xialiang Tong</a>), Central Research Institute, 2012 Laboratories'
+          description: '<a href="https://www.noahlab.com.hk">Noah Ark Lab</a>, Central Research Institute, 2012 Laboratories (Mentor: <a href="https://openreview.net/profile?id=~Xialiang_Tong1">Xialiang Tong</a>); Direction: LLMs'
         - title: Research Student
           company: Likelihood Lab, Guangzhou WenSight Intelligent Technology
           company_url: 'http://www.maxlikelihood.cn/'
@@ -163,7 +163,7 @@ sections:
           location: Remote
           date_start: '2024-02-01'
           date_end: '2024-07-31'
-          description: 'The first Elite Scholarship'
+          description: 'The first Elite Scholarship; Direction: High-Frequency Trading'
         - title: Visiting Student 
           company: Shenzhen Research Institute of Big Data (SRIBD)
           company_url: 'http://www.sribd.cn/'
@@ -171,7 +171,7 @@ sections:
           location: Shenzhen
           date_start: '2023-08-01'
           date_end: '2024-07-31'
-          description: 'AI-RAN Lab (Host: <a href="https://sites.google.com/view/guangxuzhu/home">Prof. Guangxu Zhu</a>), Data-driven Intelligent Information System Laboratory and Center for Network System Optimization; Associated with the <a href="https://www.cuhk.edu.cn/zh-hans">Chinese University of Hong Kong, Shenzhen (CUHKSZ)</a>'
+          description: 'AI-RAN Lab, Data-driven Intelligent Information System Laboratory and Center for Network System Optimization (Host: <a href="https://sites.google.com/view/guangxuzhu/home">Prof. Guangxu Zhu</a>); Associated with the <a href="https://www.cuhk.edu.cn/zh-hans">Chinese University of Hong Kong, Shenzhen (CUHKSZ); Direction: Network Intelligence</a>'
 
 
 
