@@ -98,7 +98,7 @@ sections:
           company_logo: UCL
           location: London
           date_start: '2027-01-01'
-          date_end: '2027-06-31'
+          date_end: '2027-06-30'
           description: '<a href="https://www.ucl.ac.uk/engineering/electronic-electrical-engineering">Department of Electronic and Electrical Engineering</a> (Host: <a href="https://profiles.ucl.ac.uk/72618-boli-chen">Dr. Boli Chen</a>); Direction: Intelligent Control'
         - title: Research Intern
           company: Yuanxi Technology
