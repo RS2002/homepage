@@ -17,7 +17,7 @@ sections:
       title: Recent News
       subtitle: ''
       text: |-
-        # <span style="font-weight: bold;">2027.01</span>: I began my visiting study in UCL, supervised by Dr. Boli Chen.<br>
+        <span style="font-weight: bold;">Now</span>: I am expected to graduate in July 2027 and am seeking an AP/RAP/Postdoc position. If you are interested in my profile or have any suggestions, please feel free to contact me. Thank you!<br>
         <span style="font-weight: bold;">2026.12</span>: Our paper "<span style="color: blue;">Prefix-PPO: Autoregressive Reinforcement Learning for Industrial Microgrid Energy Management with Variable Execution Horizons</span>" has been submitted for possible publication.<br>
         <span style="font-weight: bold;">2026.12</span>: I began my internship at Yuanxi Technology.<br>
         <span style="font-weight: bold;">2026.11</span>: An invitation talk "<span style="color: blue;">As Soon As Possible? Learning When to Hold in On-Demand Food Delivery with an LLM-Guided Evolutionary Algorithm</span>" will be delivered at <a href="https://www.cb.cityu.edu.hk/dao/ascihk2027/about.html">ASCI 2027</a>. <br>
