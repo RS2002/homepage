@@ -1,10 +1,10 @@
 ---
-title: (HIT Seminar 2026) MARL Is Not the Only Answer -- Exploring Different Paradigms for Large-Scale Ride-Sharing Order Dispatch
+title: (USTC Mozi Forum 2026) MARL Is Not the Only Answer -- Exploring Different Paradigms for Large-Scale Ride-Sharing Order Dispatch
 
 event: presentation
 event_url: 
 
-location: Shenzhen, Guangdong
+location: Hefei, Anhuiu
 address:
   street: 
   city: 
@@ -13,7 +13,7 @@ address:
   country: 
 
 summary: 
-abstract: '(i) 2026 Shenzhou Forum for International Young Scholars of Harbin Institute of Technology (HIT), 2026, Shenzhen, China; (ii) 2026 The Interdisciplinary Forum for Young Scholars Innovative Development in Northeastern University (NEU), 2026, Liaoning, China; (iii) Young Scholars Forum of Central South University (CSU), 2026, Changsha, China; (iv) Young Scholars Forum of Yangtze University, 2026, Nanchang, China; (v) Forum on Frontier and Interdisciplinary Innovation of Artificial Intelligence at Beijing Normal University (BNU), 2026, Beijing, China'
+abstract: '(i) Mozi Forum of University of Science and Technology of China, 2026, Hefei, China; (ii) 2026 Shenzhou Forum for International Young Scholars of Harbin Institute of Technology (HIT), 2026, Shenzhen, China; (iii) 2026 The Interdisciplinary Forum for Young Scholars Innovative Development in Northeastern University (NEU), 2026, Liaoning, China; (iv) Young Scholars Forum of Central South University (CSU), 2026, Changsha, China; (v) Young Changan Scholars Forum of Changan University, 2026, online; (vi) Forum on AI+ Finance Interdisciplinary Innovation and Development, Capital University of Economics and Business, 2026, online (vii) Forum on Frontier and Interdisciplinary Innovation of Artificial Intelligence at Beijing Normal University (BNU), 2026, Beijing, China; (viii) Young Scholars Forum of Guangdong University of Technology, 2026, online; (ix) Young Scholars Forum of Yangtze University, 2026, Nanchang, China'
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
