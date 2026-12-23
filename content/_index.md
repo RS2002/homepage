@@ -18,7 +18,7 @@ sections:
       subtitle: ''
       text: |-
         <span style="font-weight: bold;">Now</span>: I am expected to graduate in July 2027 and am seeking an AP/RAP/Postdoc position. If you are interested in my profile or have any suggestions, please feel free to contact me. Thank you!<br>
-        <span style="font-weight: bold;">2026.12</span>: Our paper "<span style="color: blue;">Prefix-PPO: Autoregressive Reinforcement Learning for Industrial Microgrid Energy Management with Variable Execution Horizons</span>" has been submitted for possible publication.<br>
+        <span style="font-weight: bold;">2026.12</span>: Our papers "<span style="color: blue;">Prefix-PPO: Autoregressive Reinforcement Learning for Industrial Microgrid Energy Management with Variable Execution Horizons</span>" and "<span style="color: blue;">Target-as-Punishment Reinforcement Learning for Joint Energy Arbitrage and Peak Demand Management in Industrial Microgrids</span>" have been submitted for possible publication.<br>
         <span style="font-weight: bold;">2026.12</span>: I began my internship at Yuanxi Technology.<br>
         <span style="font-weight: bold;">2026.11</span>: An invitation talk "<span style="color: blue;">As Soon As Possible? Learning When to Hold in On-Demand Food Delivery with an LLM-Guided Evolutionary Algorithm</span>" will be delivered at <a href="https://www.cb.cityu.edu.hk/dao/ascihk2027/about.html">ASCI 2027</a>. <br>
         <span style="font-weight: bold;">2026.11</span>: Our paper "<span style="color: blue;">RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System</span>" has been accepted by <a href="https://kdd2027.kdd.org/">KDD 2027</a>. <br>
@@ -62,7 +62,7 @@ sections:
           icon: code
           icon_pack: fas
         - name: Teaching
-          description: "<span style='display: block; text-align: left;'>**Teaching Assistant:** HKUST CIVL 4640 Introduction to Smart City Economics (Undergraduate, Spring 2026)</span><span style='display: block; text-align: left;'>**Interview:** HKUST JUPAS 2025</span>"
+          description: "<span style='display: block; text-align: left;'>**Teaching Assistant:** HKUST CIVL 4640 Introduction to Smart City Economics (Undergraduate, Spring 2026 and Spring 2027)</span><span style='display: block; text-align: left;'>**Interview:** HKUST JUPAS 2025</span>"
           icon: school
           icon_pack: fas
 #        - name: Music
@@ -75,7 +75,7 @@ sections:
         #  icon: newspaper
         #  icon_pack: fas
         - name: Research Service 
-          description: "<span style='display: block; text-align: left;'>**Society Membership:** IEEE Student Member, ACM Student Member, AAAI Student Membership,CCF Student Member</span><span style='display: block; text-align: left;'>**Workshop Chair:** ICISCC Workshop 2026</span><span style='display: block; text-align: left;'>**TPC Membership:** IEEE WCNC Workshop (2024-2026), IEEE PIMRC Workshop (2024-2025), IEEE GLOBECOM Workshop (2025), IEEE/CIC ICCC Workshop (2025)</span><span style='display: block; text-align: left;'>**Technical Reviewer:** IEEE TPAMI, IEEE TMC, IEEE/ACM TON, IEEE TCOM, IEEE IOT-J, IEEE OJ-COMS, IEEE WCL, IEEE CL, Transportation Research Part E, ACM TOMM, TJSC, Frontiers in AI, MTAP, Bentham Science Book, ICLR (2025-2027), NeurIPS (2026), ICML (2026), CVPR (2026), ACL ARR (2025-2026), ACM KDD (2027), ACM WWW (2027), AAAI (2026-2027), IEEE ICME (2024-2027), IEEE ICASSP (2024-2027), ACM ICMR (2026), IEEE GLOBECOM (2025), IEEE WCNC (2024-2026), IEEE IJCNN (2025-2027), IEEE PIMRC (2024-2025), IEEE/CIC ICCC (2025), IEEE SMC (2023), IEEE MLSP (2025-2026), IET IRC (2025), HKSTS (2024-2025), BTR (2025), IEEE AVSS (2025), ICISCC (2026)</span>"
+          description: "<span style='display: block; text-align: left;'>**Society Membership:** IEEE Student Member, ACM Student Member, AAAI Student Membership,CCF Student Member</span><span style='display: block; text-align: left;'>**Workshop Chair:** ICISCC Workshop 2026</span><span style='display: block; text-align: left;'>**TPC Membership:** IEEE WCNC Workshop (2024-2026), IEEE PIMRC Workshop (2024-2025), IEEE GLOBECOM Workshop (2025), IEEE/CIC ICCC Workshop (2025)</span><span style='display: block; text-align: left;'>**Technical Reviewer:** IEEE TPAMI, IEEE TMC, IEEE/ACM TON, IEEE TCOM, IEEE IOT-J, IEEE OJ-COMS, IEEE WCL, IEEE CL, Transportation Research Part E, ACM TOMM, TJSC, Frontiers in AI, MTAP, Bentham Science Book, ICLR (2025-2027), NeurIPS (2026), ICML (2026), CVPR (2026), ACL ARR (2025-2026), ACM KDD (2027), ACM WWW (2027), AAAI (2026-2027), ACM MM (2027), IEEE ICME (2024-2027), IEEE ICASSP (2024-2027), ACM ICMR (2026), IEEE GLOBECOM (2025), IEEE WCNC (2024-2026), IEEE IJCNN (2025-2027), IEEE PIMRC (2024-2025), IEEE/CIC ICCC (2025), IEEE SMC (2023), IEEE MLSP (2025-2026), IET IRC (2025), HKSTS (2024-2025), BTR (2025), IEEE AVSS (2025), ICISCC (2026)</span>"
           icon: book
           icon_pack: fas
 
@@ -98,7 +98,7 @@ sections:
           company_logo: UCL
           location: London
           date_start: '2027-01-01'
-          date_end: '2027-06-30'
+          date_end: '2027-05-31'
           description: '<a href="https://www.ucl.ac.uk/engineering/electronic-electrical-engineering">Department of Electronic and Electrical Engineering</a> (Host: <a href="https://profiles.ucl.ac.uk/72618-boli-chen">Dr. Boli Chen</a>); Direction: Intelligent Control'
         - title: Research Intern
           company: Yuanxi Technology
@@ -106,7 +106,7 @@ sections:
           company_logo: yuanxi
           location: Hangzhou
           date_start: '2026-12-01'
-          date_end: ''
+          date_end: '2026-12-31'
           description: 'Direction: Smart Grid'
         - title: Research Intern
           company: Meituan

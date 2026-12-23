@@ -22,7 +22,7 @@ interests:
 #  - Smart City & Intelligent Transportation & Smart Grid & Operations Research
 #  - Integrated Sensing and Communication & Network and Edge Intelligence
 #  - Music Information Retrieval & Natural Language Processing & Multi-Modal & Human-Computer Interaction
-  - Reinforcement Learning & Transfer Learning & Large Models
+  - Reinforcement Learning & Transfer Learning & Large Language Models
   - Interdisciplinary AI & Applied AI & AI Ethics
   - Intelligent Transportation & Smart Grid & Operations Research
 
